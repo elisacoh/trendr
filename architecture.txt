@@ -1,0 +1,44 @@
+trendr/
+│
+├── app/                    # Code exécutable (scripts, CLI, API)
+│   ├── main.py             # Point d'entrée principal du projet
+│   └── scheduler.py        # Tâches planifiées (ex: scraping quotidien)
+│
+├── src/                    # Code métier modulaire
+│   ├── ingestion/          # Scraping et récupération des données
+│   │   ├── reddit.py
+│   │   ├── twitter.py
+│   │   └── google_trends.py
+│   │
+│   ├── processing/         # Nettoyage et enrichissement des données
+│   │   ├── preprocessor.py
+│   │   ├── sentiment.py
+│   │   └── clustering.py
+│   │
+│   ├── scoring/            # Calcul des scores TrendVitals
+│   │   └── scorer.py
+│   │
+│   ├── models/             # Modèles ML ou règles métiers
+│   │   ├── classifier.py
+│   │   └── features.py
+│   │
+│   ├── utils/              # Fonctions transverses
+│   │   ├── logger.py
+│   │   └── config.py
+│
+├── data/                   # Données locales
+│   ├── raw/                # Données brutes (scraping)
+│   ├── processed/          # Données nettoyées / enrichies
+│   └── trends/             # Résultats finaux (trends, scores, etc.)
+│
+├── notebooks/              # Analyses exploratoires
+│   └── 01_sneaker_trend_exploration.ipynb
+│
+├── tests/                  # Tests unitaires
+│   └── test_scorer.py
+│
+├── .env                    # Variables sensibles (.gitignored)
+├── requirements.txt        # Dépendances du projet
+├── pyproject.toml          # Si tu choisis poetry
+├── README.md               # Description du projet
+└── .gitignore
